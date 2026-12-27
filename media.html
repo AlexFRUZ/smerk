@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Медіа: відео та статті про світло</title>
+  <meta name="description" content="Фільм про один вечір із лампою Смерк, відео про будову та статті про вечірнє світло.">
+  <meta property="og:title" content="Медіа: відео та статті про світло">
+  <meta property="og:description" content="Фільм про один вечір із лампою Смерк, відео про будову та статті про вечірнє світло.">
+  <meta property="og:image" content="img/rim.webp">
+  <meta name="theme-color" content="#dfe3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">До основного вмісту</a>
+
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Головна навігація">
+    <div class="container-xxl">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 16a9 9 0 0 1 18 0z" fill="#e98a4e"/><path d="M4 16h24l-2.6 12.2a1 1 0 0 1-1 .8H7.600a1 1 0 0 1-1-.8z" fill="#1b2247"/></svg>Смерк</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Про лампу</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="media.html">Медіа</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="night">
+      <div class="container-xxl page-head">
+        <h1 class="mb-5">Шість годин за шістнадцять секунд</h1>
+        <div class="row gy-4">
+          <div class="col-lg-8">
+            <video class="film" id="film" controls playsinline muted preload="metadata" poster="img/film1.webp" width="1280" height="720" aria-label="Фільм без звуку: лампа впродовж вечора"><source src="video/vechir.mp4" type="video/mp4"></video>
+          </div>
+          <div class="col-lg-4">
+            <p>Камера стоїть нерухомо, рухаються лише сонце та куля. Оберіть годину, щоб перейти до неї. Відео без звуку.</p>
+            <ul class="chapters mt-4">
+              <li><button type="button" data-t="0"><span>17:00</span><span>Сонце у вікні, куля вгорі</span></button></li>
+              <li><button type="button" data-t="5.3"><span>19:00</span><span>Стіна рожевіє</span></button></li>
+              <li><button type="button" data-t="9"><span>20:20</span><span>Синя година</span></button></li>
+              <li><button type="button" data-t="14"><span>22:15</span><span>Куля майже за обрієм</span></button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="container-xxl">
+        <div class="row gy-4 align-items-center">
+          <div class="col-lg-5">
+            <h2>Лампа складається сама</h2>
+            <p class="mt-4">Акумулятор на дно, кільце на шток, куля зверху. У житті це займає хвилину й не потребує викрутки.</p>
+            <p class="mb-0"><a href="about.html">Прочитати про будову лампи</a></p>
+          </div>
+          <div class="col-lg-7">
+            <video class="film" controls playsinline muted loop preload="metadata" poster="img/parts.webp" width="1280" height="720" aria-label="Відео без звуку: частини лампи складаються разом"><source src="video/skladannia.mp4" type="video/mp4"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container-xxl pb-5">
+      <h2 class="mb-5">Читати про світло</h2>
+        <article class="article">
+          <img src="img/dark-s.webp" width="800" height="600" alt="" loading="lazy">
+          <div><h3 class="mb-0">Як освітити вечір без електрики</h3><p>Три правила, щоб одного джерела світла вистачило на всю кімнату.</p></div>
+          <button class="btn btn-ink" type="button" data-bs-toggle="modal" data-bs-target="#a1" aria-label="Читати: Як освітити вечір без електрики">Читати</button>
+        </article>
+        <article class="article">
+          <img src="img/rim-s.webp" width="800" height="600" alt="" loading="lazy">
+          <div><h3 class="mb-0">Чому вечірнє світло тепле</h3><p>Що відбувається із сонцем на заході й до чого тут лампа.</p></div>
+          <button class="btn btn-ink" type="button" data-bs-toggle="modal" data-bs-target="#a2" aria-label="Читати: Чому вечірнє світло тепле">Читати</button>
+        </article>
+        <article class="article">
+          <img src="img/glaze-s.webp" width="800" height="600" alt="" loading="lazy">
+          <div><h3 class="mb-0">Звідки на поливі темні цятки</h3><p>Невеличка історія про залізо, вогонь і випадковість.</p></div>
+          <button class="btn btn-ink" type="button" data-bs-toggle="modal" data-bs-target="#a3" aria-label="Читати: Звідки на поливі темні цятки">Читати</button>
+        </article>
+    </section>
+
+    <section class="dusk block">
+      <div class="container-xxl">
+        <div class="row gy-4">
+          <div class="col-lg-5"><h2>Для публікацій</h2><p class="mt-4">Зображення та логотип можна використовувати в розповідях про «Смерк».</p></div>
+          <div class="col-lg-7">
+            <ul class="kit">
+              <li><a href="img/trio.webp" download="smerk-try-polyvy.webp"><span>Три поливи</span><span>Завантажити WebP</span></a></li>
+              <li><a href="img/window.webp" download="smerk-interier.webp"><span>Лампа в інтер’єрі</span><span>Завантажити WebP</span></a></li>
+              <li><a href="video/vechir.mp4" download="smerk-vechir.mp4"><span>Фільм «Шість годин»</span><span>Завантажити MP4</span></a></li>
+              <li><a href="img/favicon.svg" download="smerk-logo.svg"><span>Знак</span><span>Завантажити SVG</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade reader" id="a1" tabindex="-1" aria-labelledby="a1-t" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+        <div class="modal-header"><span></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button></div>
+        <div class="modal-body">
+          <h2 class="mb-4" id="a1-t">Як освітити вечір без електрики</h2>
+          <p>Одна лампа здатна освітити кімнату, якщо допомогти їй стінами. Коли вимикають електрику, більшість ставить ліхтар просто перед собою. Очі звикають до яскравої плями, і все довкола здається ще темнішим.</p>
+          <p><strong>Ставте світло біля світлої стіни.</strong> Стіна працює як великий екран: відбиває промені й розсіює їх по кімнаті. Відстані у двадцять-тридцять сантиметрів досить.</p>
+          <p><strong>Підніміть лампу до рівня очей.</strong> На стосі книжок вона дає довші й м’якші тіні, ніж на підлозі. Тоді легше ходити кімнатою.</p>
+          <p><strong>Зменшуйте яскравість поступово.</strong> За пів години очі пристосуються до темряви, і половини світла вистачить для розмови чи вечері. Заразом довше протримається заряд.</p>
+        </div>
+      </div></div>
+    </div>
+    <div class="modal fade reader" id="a2" tabindex="-1" aria-labelledby="a2-t" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+        <div class="modal-header"><span></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button></div>
+        <div class="modal-body">
+          <h2 class="mb-4" id="a2-t">Чому вечірнє світло тепле</h2>
+          <p>Опівдні сонячне світло проходить крізь атмосферу найкоротшим шляхом. На заході цей шлях стає в десятки разів довшим. Повітря розсіює сині промені на всі боки, а до нас доходять переважно жовті, помаранчеві й червоні.</p>
+          <p>Колір світла описують температурою в кельвінах. Полуденне сонце має близько 5500 K, лампа розжарювання близько 2700 K, полум’я свічки приблизно 1900 K. Що менше число, то тепліший колір.</p>
+          <p>Око чутливе до цих змін. Яскраве світло із синьою складовою підказує мозку, що день триває, а тьмяне й тепле менше заважає готуватися до сну. Тому «Смерк» починає вечір із 2700 K і закінчує на 1800 K, біля самої свічки.</p>
+        </div>
+      </div></div>
+    </div>
+    <div class="modal fade reader" id="a3" tabindex="-1" aria-labelledby="a3-t" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+        <div class="modal-header"><span></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button></div>
+        <div class="modal-body">
+          <h2 class="mb-4" id="a3-t">Звідки на поливі темні цятки</h2>
+          <p>Цятки на синій та білій лампах не намальовані. Це залізо, яке є майже в кожній глині. У печі його частинки плавляться, піднімаються крізь поливу й темніють на поверхні.</p>
+          <p>Передбачити візерунок неможливо. На нього впливають порція глини, місце в печі та швидкість остигання. Гончар може лише зробити цяток більше чи менше, додавши у глину дрібного залізистого піску.</p>
+          <p>Через це дві лампи з однієї печі відрізняються. Якщо замовляєте пару, напишіть про це в коментарі: підберемо глечики, схожі між собою.</p>
+        </div>
+      </div></div>
+    </div>
+  </main>
+
+  <footer class="night foot">
+    <div class="container-xxl">
+      <div class="row gy-4">
+        <div class="col-md-6">
+          <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 16a9 9 0 0 1 18 0z" fill="#e98a4e"/><path d="M4 16h24l-2.6 12.2a1 1 0 0 1-1 .8H7.600a1 1 0 0 1-1-.8z" fill="#c6cde0"/></svg>Смерк</a>
+          <p class="mt-3 mb-0">Настільна лампа, що вечоріє разом із вами.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про лампу</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="media.html">Медіа</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://web.telegram.org/" target="_blank" rel="noopener">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">Навчальний проєкт, 2026. Бренд, товар і контакти вигадані; зображення та відео створено у 3D спеціально для цього сайту.</p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

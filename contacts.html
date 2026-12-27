@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти та замовлення лампи Смерк</title>
+  <meta name="description" content="Замовити лампу Смерк, поставити запитання або домовитися про співпрацю.">
+  <meta property="og:title" content="Контакти та замовлення лампи Смерк">
+  <meta property="og:description" content="Замовити лампу Смерк, поставити запитання або домовитися про співпрацю.">
+  <meta property="og:image" content="img/rim.webp">
+  <meta name="theme-color" content="#dfe3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">До основного вмісту</a>
+
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Головна навігація">
+    <div class="container-xxl">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 16a9 9 0 0 1 18 0z" fill="#e98a4e"/><path d="M4 16h24l-2.6 12.2a1 1 0 0 1-1 .8H7.600a1 1 0 0 1-1-.8z" fill="#1b2247"/></svg>Смерк</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Про лампу</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+          <li class="nav-item"><a class="nav-link" href="media.html">Медіа</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacts.html">Контакти</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="container-xxl page-head">
+      <div class="row gy-4 align-items-end">
+        <div class="col-lg-7"><h1 class="mb-0">Напишіть, доки не стемніло</h1></div>
+        <div class="col-lg-5"><p class="lead">Або після. Відповідаємо протягом двох робочих днів.</p></div>
+      </div>
+    </header>
+
+    <section class="container-xxl" style="padding-bottom:var(--gap)">
+      <div class="row gy-5">
+        <div class="col-lg-7">
+          <form id="form" class="row g-4" novalidate>
+            <div class="col-md-6">
+              <label class="form-label" for="name">Ім’я</label>
+              <input class="form-control" id="name" name="name" autocomplete="name" pattern=".*\S.*" required>
+              <div class="invalid-feedback">Впишіть ім’я, щоб ми знали, як до вас звертатися.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="email">Електронна пошта</label>
+              <input class="form-control" id="email" name="email" type="email" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required>
+              <div class="invalid-feedback">Впишіть адресу у форматі name@example.com.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="topic">Тема</label>
+              <select class="form-select" id="topic" name="topic">
+                <option value="question">Запитання про лампу</option>
+                <option value="order">Замовлення</option>
+                <option value="repair">Ремонт або заміна деталі</option>
+                <option value="press">Публікація чи співпраця</option>
+              </select>
+            </div>
+            <div class="col-md-6" id="glaze-row" hidden>
+              <label class="form-label" for="glaze">Полива</label>
+              <select class="form-select" id="glaze" name="glaze">
+                <option value="syzyi">Сиза, 4 800 грн</option>
+                <option value="hlyna">Глина, 4 200 грн</option>
+                <option value="sil">Сіль, 4 800 грн</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="message">Повідомлення</label>
+              <textarea class="form-control" id="message" name="message" rows="5" minlength="10" required></textarea>
+              <div class="invalid-feedback">Напишіть щонайменше 10 символів.</div>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="agree" name="agree" required>
+                <label class="form-check-label" for="agree">Погоджуюся, що мої дані використають для відповіді</label>
+                <div class="invalid-feedback">Без цієї згоди ми не зможемо відповісти.</div>
+              </div>
+            </div>
+            <div class="col-12"><button class="btn btn-ink" type="submit">Надіслати повідомлення</button></div>
+          </form>
+        </div>
+        <div class="col-lg-4 offset-lg-1">
+          <dl class="reach">
+            <dt>Пошта</dt><dd><a href="mailto:hello@smerk.example">hello@smerk.example</a></dd>
+            <dt>Майстерня</dt><dd>Опішня, Полтавська область<br><a class="fs-6" href="https://www.openstreetmap.org/search?query=%D0%9E%D0%BF%D1%96%D1%88%D0%BD%D1%8F" target="_blank" rel="noopener">Відкрити на карті</a></dd>
+            <dt>Години роботи</dt><dd>Вівторок – субота,<br>11:00 – 19:00</dd>
+            <dt class="mb-2">Соціальні мережі</dt>
+          </dl>
+          <ul class="social">
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://web.telegram.org/" target="_blank" rel="noopener">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="sent" tabindex="-1" aria-labelledby="sent-title" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-body p-4 p-md-5">
+        <h2 class="h3" id="sent-title"></h2><p id="sent-text"></p>
+        <button class="btn btn-ink" type="button" data-bs-dismiss="modal">Закрити</button>
+      </div></div></div>
+    </div>
+  </main>
+
+  <footer class="night foot">
+    <div class="container-xxl">
+      <div class="row gy-4">
+        <div class="col-md-6">
+          <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 16a9 9 0 0 1 18 0z" fill="#e98a4e"/><path d="M4 16h24l-2.6 12.2a1 1 0 0 1-1 .8H7.600a1 1 0 0 1-1-.8z" fill="#c6cde0"/></svg>Смерк</a>
+          <p class="mt-3 mb-0">Настільна лампа, що вечоріє разом із вами.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про лампу</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="media.html">Медіа</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://web.telegram.org/" target="_blank" rel="noopener">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">Навчальний проєкт, 2026. Бренд, товар і контакти вигадані; зображення та відео створено у 3D спеціально для цього сайту.</p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

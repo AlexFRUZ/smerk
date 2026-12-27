@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Про лампу Смерк: поливи, будова, характеристики</title>
+  <meta name="description" content="Три поливи, будова, розміри та відповіді на запитання про лампу Смерк.">
+  <meta property="og:title" content="Про лампу Смерк: поливи, будова, характеристики">
+  <meta property="og:description" content="Три поливи, будова, розміри та відповіді на запитання про лампу Смерк.">
+  <meta property="og:image" content="img/rim.webp">
+  <meta name="theme-color" content="#dfe3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">До основного вмісту</a>
+
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Головна навігація">
+    <div class="container-xxl">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 16a9 9 0 0 1 18 0z" fill="#e98a4e"/><path d="M4 16h24l-2.6 12.2a1 1 0 0 1-1 .8H7.600a1 1 0 0 1-1-.8z" fill="#1b2247"/></svg>Смерк</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">Про лампу</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+          <li class="nav-item"><a class="nav-link" href="media.html">Медіа</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="container-xxl page-head">
+      <div class="row gy-4 align-items-end">
+        <div class="col-lg-7"><h1 class="mb-0">Куля, глечик і один рух</h1></div>
+        <div class="col-lg-5"><p class="lead">«Смерк» — старе слово для вечірніх сутінків. Ми зробили лампу, яка поводиться так само: не гасне раптово, а сідає за обрій.</p></div>
+      </div>
+    </header>
+
+    <section class="picker" id="glazes" aria-label="Вибір поливи">
+      <div class="shot tab-content">
+          <div class="tab-pane fade show active" id="p-syzyi" role="tabpanel" aria-labelledby="t-syzyi"><img src="img/c_syzyi.webp" width="1200" height="1500" alt="Синьо-сіра лампа Смерк"></div>
+          <div class="tab-pane fade" id="p-hlyna" role="tabpanel" aria-labelledby="t-hlyna"><img src="img/c_hlyna.webp" width="1200" height="1500" alt="Теракотова лампа Смерк"></div>
+          <div class="tab-pane fade" id="p-sil" role="tabpanel" aria-labelledby="t-sil"><img src="img/c_sil.webp" width="1200" height="1500" alt="Біла лампа Смерк"></div>
+      </div>
+      <div class="side">
+        <h2 class="mb-0">Оберіть поливу</h2>
+        <div class="nav nav-tabs swatches" role="tablist" aria-label="Поливи">
+            <button class="nav-link active" id="t-syzyi" data-glaze="syzyi" data-bs-toggle="tab" data-bs-target="#p-syzyi" type="button" role="tab" aria-controls="p-syzyi" aria-selected="true"><i style="--c:#3f5683"></i>Сиза</button>
+            <button class="nav-link" id="t-hlyna" data-glaze="hlyna" data-bs-toggle="tab" data-bs-target="#p-hlyna" type="button" role="tab" aria-controls="p-hlyna" aria-selected="false"><i style="--c:#b1552f"></i>Глина</button>
+            <button class="nav-link" id="t-sil" data-glaze="sil" data-bs-toggle="tab" data-bs-target="#p-sil" type="button" role="tab" aria-controls="p-sil" aria-selected="false"><i style="--c:#ddd7cf"></i>Сіль</button>
+        </div>
+        <div aria-live="polite">
+            <div data-about="syzyi"><p class="lead">Блискуча синьо-сіра полива з темними цятками. Удень спокійна, а біля світла стає майже чорною.</p><p class="price mb-0">4 800 грн</p></div>
+            <div data-about="hlyna" hidden><p class="lead">Без поливи. Матова теракота тепла на дотик і найм’якше відбиває світло на стіл.</p><p class="price mb-0">4 200 грн</p></div>
+            <div data-about="sil" hidden><p class="lead">Біла напівматова полива з піщаним крапом. Найсвітліша з трьох: увечері вбирає колір кімнати.</p><p class="price mb-0">4 800 грн</p></div>
+        </div>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn btn-glow" id="order" href="contacts.html?glaze=syzyi#form">Замовити лампу</a>
+          <button class="btn btn-line" type="button" data-bs-toggle="modal" data-bs-target="#dims">Показати розміри</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="container-xxl">
+        <div class="row gy-5">
+          <div class="col-lg-6">
+            <h2>Що всередині</h2>
+            <p class="mt-4">Чотири частини складаються одна в одну. Куля лежить на кільці зі світлодіодами, кільце ковзає по штоку, а важкий акумулятор на дні не дає лампі перекинутися.</p>
+            <img class="mt-4 w-100 object-fit-cover" style="aspect-ratio:4/3" src="img/parts.webp" width="1280" height="720" alt="Лампа, розібрана на частини: куля, світлодіодне кільце, акумулятор і глечик" loading="lazy">
+          </div>
+          <div class="col-lg-6">
+            <h2 class="mb-4">Характеристики</h2>
+            <table class="table specs mb-0">
+              <tbody>
+                <tr><th scope="row">Світловий потік</th><td>від 15 до 450 лм</td></tr>
+                <tr><th scope="row">Колірна температура</th><td>від 1800 до 2700 K</td></tr>
+                <tr><th scope="row">Акумулятор</th><td>48 Вт·год, змінний</td></tr>
+                <tr><th scope="row">Час роботи, куля вгорі</th><td>9 годин</td></tr>
+                <tr><th scope="row">Час роботи, куля наполовину</th><td>40 годин</td></tr>
+                <tr><th scope="row">Заряджання</th><td>USB-C, 3 години</td></tr>
+                <tr><th scope="row">Матеріали</th><td>кераміка, опалове скло, алюміній</td></tr>
+                <tr><th scope="row">Вага</th><td>2,8 кг</td></tr>
+                <tr><th scope="row">Гарантія</th><td>5 років</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dusk block">
+      <div class="container-xxl">
+        <div class="row gy-5">
+          <div class="col-lg-5">
+            <h2>Глечик росте два тижні</h2>
+            <img class="mt-5" src="img/glaze.webp" width="1200" height="1500" alt="Поверхня синьої поливи зблизька: горизонтальні сліди гончарного круга й темні цятки" loading="lazy">
+          </div>
+          <div class="col-lg-7">
+            <ol class="steps">
+              <li><div><h3>Точіння</h3><p>Гончар витягує стінку з одного шматка глини. На це йде близько двадцяти хвилин і багато років досвіду.</p></div></li>
+              <li><div><h3>Сушіння</h3><p>Глечик сохне десять днів під тканиною. Якщо поспішити, стінка трісне вже в печі.</p></div></li>
+              <li><div><h3>Перший випал</h3><p>За температури 950 °C глина стає черепком: твердим, але ще пористим.</p></div></li>
+              <li><div><h3>Полива</h3><p>Глечик занурюють у поливу одним рухом. Теракотову версію на цьому етапі лише шліфують.</p></div></li>
+              <li><div><h3>Другий випал</h3><p>За 1180 °C полива плавиться й проявляє темні цятки заліза. Після остигання глечик зустрічається з кулею.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="container-xxl">
+        <div class="row gy-4">
+          <div class="col-lg-4"><h2>Запитання про лампу</h2><p class="mt-4">Не знайшли відповіді? <a href="contacts.html#form">Напишіть нам</a>.</p></div>
+          <div class="col-lg-8">
+            <div class="accordion" id="faq">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q0" aria-expanded="true" aria-controls="q0">Чи нагрівається куля?</button></h3>
+                <div id="q0" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body pt-0"><p class="mb-3">Ні, вона лишається ледь теплою. Світлодіоди споживають щонайбільше 5 ват, а тепло відводить алюмінієве кільце всередині.</p></div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="false" aria-controls="q1">Як вимкнути лампу повністю?</button></h3>
+                <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body pt-0"><p class="mb-3">Опустіть кулю до клацання. Щоб увімкнути, натисніть ще раз: вона трохи підніметься, а далі її можна підтягнути рукою.</p></div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">Скільки триває заряджання?</button></h3>
+                <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body pt-0"><p class="mb-3">Близько трьох годин від зарядного пристрою USB-C на 20 ват. Лампою можна користуватися й під час заряджання.</p></div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">Чи можна ставити її надворі?</button></h3>
+                <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body pt-0"><p class="mb-3">На терасі в суху погоду можна. Від дощу лампа не захищена, тож на ніч заберіть її до кімнати.</p></div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false" aria-controls="q4">Що робити, якщо глечик розбився?</button></h3>
+                <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body pt-0"><p class="mb-3">Напишіть нам: виточимо новий у тій самій поливі. Куля, кільце й акумулятор переставляються в нього за хвилину.</p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade dims" id="dims" tabindex="-1" aria-labelledby="dims-title" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content">
+        <div class="modal-header"><h2 class="h3 modal-title" id="dims-title">Розміри лампи</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button></div>
+        <div class="modal-body px-4 pb-4">
+          <svg viewBox="0 0 640 400" width="100%" role="img" aria-label="Висота 30 сантиметрів з піднятою кулею, 19 сантиметрів з опущеною, діаметр 20 сантиметрів" font-size="19" fill="#1b2247"><g transform="translate(40,0)"><circle cx="100" cy="127" r="67" fill="#ffb888"/><path d="M18 168h164c2 60-12 110-20 132h-124c-8-22-22-72-20-132z" fill="#2a3468"/><path d="M212 300V60M206 300h12M206 60h12" stroke="#1b2247" fill="none"/><text x="222" y="186">30 см</text><path d="M18 322h164M18 316v12M182 316v12" stroke="#1b2247"/><text x="100" y="350" text-anchor="middle">20 см</text><text x="100" y="382" text-anchor="middle">куля вгорі</text></g><g transform="translate(350,0)"><circle cx="100" cy="215" r="67" fill="#ffb888"/><path d="M18 168h164c2 60-12 110-20 132h-124c-8-22-22-72-20-132z" fill="#2a3468"/><path d="M212 300V148M206 300h12M206 148h12" stroke="#1b2247" fill="none"/><text x="222" y="230">19 см</text><path d="M18 322h164M18 316v12M182 316v12" stroke="#1b2247"/><text x="100" y="350" text-anchor="middle">20 см</text><text x="100" y="382" text-anchor="middle">куля внизу</text></g></svg>
+        </div>
+      </div></div>
+    </div>
+  </main>
+
+  <footer class="night foot">
+    <div class="container-xxl">
+      <div class="row gy-4">
+        <div class="col-md-6">
+          <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 16a9 9 0 0 1 18 0z" fill="#e98a4e"/><path d="M4 16h24l-2.6 12.2a1 1 0 0 1-1 .8H7.600a1 1 0 0 1-1-.8z" fill="#c6cde0"/></svg>Смерк</a>
+          <p class="mt-3 mb-0">Настільна лампа, що вечоріє разом із вами.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про лампу</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="media.html">Медіа</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://web.telegram.org/" target="_blank" rel="noopener">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">Навчальний проєкт, 2026. Бренд, товар і контакти вигадані; зображення та відео створено у 3D спеціально для цього сайту.</p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
